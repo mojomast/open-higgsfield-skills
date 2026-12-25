@@ -409,6 +409,24 @@ skills/google-colab-runner/scripts/comfy_client.py is a copy of skills/comfyui-c
   from https://github.com/marciano71/forkfield/blob/8bf98c0432a6171fa3a7ac0b4423945418403442/README.md
   MIT, Copyright (c) 2026 ESTOESMARTE SRL
 
+## Adapted from Comfy-Org/workflow_templates, December 2026
+Source: https://github.com/Comfy-Org/workflow_templates at commit 0b7d926a3ea5e40a26e930dae06813d79c572b45, MIT, Copyright (c) 2023-present Comfy Org (licenses/Comfy-Org__workflow_templates.LICENSE).
+Converted with ComfyUI 0.50.0 (commit 42fcf290e59d) and its frontend, then modified by skills/google-colab-runner/scripts/ui_to_api/adapt.py: unused switch branches and preview nodes removed, prompts and inputs cleared, size inputs exposed. That script lists the exact edits for each file.
+- skills/flux3-klein-stills/workflows/ming_image_02_design_t2i.api.json: image_ming_image_01_design_t2i.json
+- skills/flux3-klein-stills/workflows/minimax_h3_image_t2i.api.json: image_minimax_h3_image_t2i.json
+- skills/image-edit/workflows/flux3_klein_edit.api.json, flux3_klein_edit_ref.api.json: image_flux3_klein_distilled_image_edit.json
+- skills/image-edit/workflows/kandinsky_imagesr2_upscale.api.json: utility_kandinsky_imagesr_2_0_upscale_image.json
+- skills/ltx25-image-to-video/workflows/ltx25_dfr_i2v.api.json: video_ltx2_5_dfr_i2v.json
+- skills/minimax-h3-video/workflows/h3_i2v.api.json, h3_flf2v.api.json: video_minimax_h3_i2v.json
+- skills/minimax-h3-video/workflows/h3_fast_i2v.api.json: video_fastvideo_fasth3_i2v.json
+- skills/minimax-h3-video/workflows/h3_reference_to_video.api.json: video_minimax_h3_r2v.json
+- skills/character-swap-h3/workflows/h3_character_swap_official.api.json: video_minimax_h3_character_swap.json
+- skills/video-inpaint-remove/workflows/void_remove.api.json: utility_void_video_inpainting.json
+- skills/video-upscale/workflows/relayvsr_x2_video.api.json, relayvsr_x4_video.api.json: utility_relayvsr_video_x2_upscale.json, utility_relayvsr_video_x4_upscale.json
+- skills/music-sfx/workflows/music_ace_music_flash.api.json: audio_ace_music_flash.json
+- skills/background-matte/workflows/birefnet_v2_transparent.api.json: utility_birefnet_v2_remove_background.json
+The image-alignment lines in skills/minimax-h3-video/workflows/*.defaults.json are the fixed input format from MiniMax's H3 prompt guide.
+
 ## Copied and modified
 - skills/shot-qc/scripts/hyperkut_export_qc.py: from MajoorWaldi/HyperKut-Studio backend/export_qc.py (MIT, Copyright (c) 2026 Ewald ALOEBOETOE). Modified: a provenance header, an import fallback to the local media_info.py, and a CLI block.
 
